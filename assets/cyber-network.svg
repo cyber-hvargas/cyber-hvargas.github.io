@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" fill="none">
+  <defs>
+    <linearGradient id="glow" x1="1200" y1="0" x2="540" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35B8AE" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#173C51" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" stroke="#A8E8DF" stroke-opacity=".09"/>
+      <circle cx="0" cy="0" r="2" fill="#A8E8DF" fill-opacity=".26"/>
+    </pattern>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(-622 294 -275 -582 1264 140)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53DAC8" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#53DAC8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="#10242D" d="M0 0h1600v800H0z"/>
+  <path fill="url(#glow)" d="M0 0h1600v800H0z"/>
+  <path fill="url(#light)" d="M0 0h1600v800H0z"/>
+  <path fill="url(#grid)" d="M0 0h1600v800H0z"/>
+  <g stroke="#65D8CA" stroke-opacity=".2">
+    <path d="m940 162 122 70 122-70 122 70v140l-122 70-122-70-122 70-122-70V232z"/>
+    <path d="m1184 302 122 70v140l-122 70-122-70V372z"/>
+    <path d="m940 442 122 70v140l-122 70-122-70V512z"/>
+    <path d="m1428 442 122 70v140l-122 70-122-70V512z"/>
+  </g>
+  <g fill="#8FE1D5">
+    <circle cx="940" cy="162" r="4"/>
+    <circle cx="1062" cy="232" r="4"/>
+    <circle cx="1184" cy="162" r="4"/>
+    <circle cx="1306" cy="232" r="4"/>
+    <circle cx="1184" cy="372" r="4"/>
+    <circle cx="1428" cy="442" r="4"/>
+    <circle cx="1062" cy="512" r="4"/>
+    <circle cx="940" cy="652" r="4"/>
+    <circle cx="1306" cy="512" r="4"/>
+  </g>
+</svg>
